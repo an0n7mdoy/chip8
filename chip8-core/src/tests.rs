@@ -1,7 +1,7 @@
 use crate::hardware::{Hardware, FONT_SET};
 
 #[cfg(test)]
-mod tests {
+mod testing {
     use super::*;
 
     #[test]
