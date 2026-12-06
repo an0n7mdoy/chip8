@@ -4,6 +4,7 @@
 
 A CHIP-8 emulator written in Rust. It runs as a **native desktop app** and, from the exact same code, compiles to **WebAssembly** so it plays in the browser — [try it live](https://an0n7mdoy.github.io/chip8/). Includes a built-in library of 20+ classic games that you can scroll through.
 
+
 ## What is CHIP-8?
 
 CHIP-8 is an interpreted virtual machine from the mid-1970s, designed to make simple games easier to write on early hobbyist computers. It's tiny — 35 instructions, 4 KB of memory, a 64×32 monochrome display, a 16-key hex keypad, and two timers. The games (Pong, Space Invaders, Tetris, Breakout, and friends) are public-domain classics are decades old.
